@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Checkout | Student Smart Market</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-page="checkout">
+  <div class="site-shell">
+    <header class="topbar">
+      <a class="brand" href="index.html">
+        <span class="brand-mark">SS</span>
+        <span>
+          <strong>Student Smart Market</strong>
+          <small>Affordable campus essentials</small>
+        </span>
+      </a>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="products.html">Products</a>
+        <a href="wishlist.html">Wishlist</a>
+        <a href="cart.html">Cart <span class="nav-count" data-cart-count>0</span></a>
+        <a href="auth.html">Login</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="icon-button" type="button" data-theme-toggle aria-label="Toggle theme">◐</button>
+      </div>
+    </header>
+
+    <main class="page-layout">
+      <section class="checkout-panel">
+        <div class="section-heading">
+          <div>
+            <span class="eyebrow">Checkout</span>
+            <h1>Fast, student-friendly checkout</h1>
+          </div>
+        </div>
+        <form class="checkout-form" data-checkout-form>
+          <div class="form-row">
+            <label>
+              Full Name
+              <input type="text" name="name" placeholder="Enter your name" required />
+            </label>
+            <label>
+              Phone Number
+              <input type="tel" name="phone" placeholder="+91 98XXXXXXXX" required />
+            </label>
+          </div>
+          <label>
+            Address
+            <textarea name="address" rows="4" placeholder="Hostel / flat / campus address" required></textarea>
+          </label>
+          <div class="payment-options">
+            <label class="payment-card">
+              <input type="radio" name="payment" value="UPI QR" checked />
+              <span>UPI QR</span>
+              <small>Scan demo QR below</small>
+            </label>
+            <label class="payment-card">
+              <input type="radio" name="payment" value="Credit Card" />
+              <span>Credit Card</span>
+              <small>Demo details only</small>
+            </label>
+            <label class="payment-card">
+              <input type="radio" name="payment" value="Cash on Delivery" />
+              <span>Cash on Delivery</span>
+              <small>Pay at delivery</small>
+            </label>
+          </div>
+          <div class="payment-details">
+            <div class="upi-box" data-upi-box>
+              <img src="https://api.qrserver.com/v1/create-qr-code/?size=180x180&data=upi%3A%2F%2Fpay%3Fpa%3Dstudentsmartmarket%40upi%26pn%3DStudent%2520Smart%2520Market" alt="Demo UPI QR code" />
+              <p>UPI ID: studentsmartmarket@upi</p>
+            </div>
+            <div class="card-fields" data-card-fields>
+              <label>
+                Card Number
+                <input type="text" name="cardNumber" placeholder="1234 5678 9012 3456" />
+              </label>
+              <div class="form-row">
+                <label>
+                  Expiry
+                  <input type="text" name="expiry" placeholder="MM/YY" />
+                </label>
+                <label>
+                  CVV
+                  <input type="text" name="cvv" placeholder="123" />
+                </label>
+              </div>
+            </div>
+          </div>
+          <button class="primary-button full-width" type="submit">Place Demo Order</button>
+        </form>
+      </section>
+      <aside class="summary-card" data-checkout-summary></aside>
+    </main>
+  </div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

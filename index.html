@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Student Smart Market</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-page="home">
+  <div class="site-shell">
+    <header class="topbar">
+      <a class="brand" href="index.html">
+        <span class="brand-mark">SS</span>
+        <span>
+          <strong>Student Smart Market</strong>
+          <small>Affordable campus essentials</small>
+        </span>
+      </a>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="products.html">Products</a>
+        <a href="wishlist.html">Wishlist</a>
+        <a href="cart.html">Cart <span class="nav-count" data-cart-count>0</span></a>
+        <a href="auth.html">Login</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="icon-button" type="button" data-theme-toggle aria-label="Toggle theme">◐</button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-copy">
+          <span class="eyebrow">Built for student life</span>
+          <h1>Affordable Essentials for Every Student</h1>
+          <p>Buy and sell books, notes, gadgets, hostel items, and study accessories with prices that actually fit a student budget.</p>
+          <form class="smart-search" action="products.html">
+            <input type="search" name="search" placeholder="Search affordable study items..." />
+            <button type="submit">Smart Search</button>
+          </form>
+          <div class="hero-actions">
+            <a class="primary-button" href="products.html">Explore Products</a>
+            <a class="secondary-button" href="wishlist.html">View Wishlist</a>
+          </div>
+          <div class="hero-stats">
+            <article><strong>5K+</strong><span>Student orders</span></article>
+            <article><strong>1200+</strong><span>Affordable listings</span></article>
+            <article><strong>4.8/5</strong><span>Average rating</span></article>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="floating-card">
+            <span class="badge badge-sale">20% OFF</span>
+            <img src="https://images.unsplash.com/photo-1513258496099-48168024aec0?auto=format&fit=crop&w=900&q=80" alt="Student essentials" />
+            <div class="floating-card-body">
+              <strong>Student Deal Pack</strong>
+              <p>Curated semester starter bundle with books, lamp, and accessories.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="section-heading">
+          <div>
+            <span class="eyebrow">Featured categories</span>
+            <h2>Everything students need in one marketplace</h2>
+          </div>
+        </div>
+        <div class="category-grid" data-category-grid></div>
+      </section>
+
+      <section class="section section-soft">
+        <div class="section-heading">
+          <div>
+            <span class="eyebrow">Student deals</span>
+            <h2>Discounted picks for budget-focused shopping</h2>
+          </div>
+          <a class="text-link" href="products.html?tag=deal">Browse all deals</a>
+        </div>
+        <div class="product-grid" data-student-deals></div>
+      </section>
+
+      <section class="section">
+        <div class="section-heading">
+          <div>
+            <span class="eyebrow">AI Recommended for You</span>
+            <h2>Smart picks based on student trends</h2>
+          </div>
+          <a class="text-link" href="products.html?tag=recommended">See recommendations</a>
+        </div>
+        <div class="recommended-grid" data-recommended-grid></div>
+      </section>
+
+      <section class="section">
+        <div class="section-heading">
+          <div>
+            <span class="eyebrow">Loved on campus</span>
+            <h2>Student testimonials</h2>
+          </div>
+        </div>
+        <div class="testimonial-grid" data-testimonials></div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div>
+        <strong>Student Smart Market</strong>
+        <p>Helping students buy smarter, save more, and study better.</p>
+      </div>
+      <div>
+        <strong>Contact</strong>
+        <p>Email: hello@studentsmartmarket.demo</p>
+        <p>Phone: +91 98765 43210</p>
+      </div>
+      <div>
+        <strong>Visit</strong>
+        <p>Campus Startup Block, Innovation Street</p>
+        <p>Open daily from 9:00 AM to 9:00 PM</p>
+      </div>
+    </footer>
+  </div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

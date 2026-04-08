@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Products | Student Smart Market</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-page="products">
+  <div class="site-shell">
+    <header class="topbar">
+      <a class="brand" href="index.html">
+        <span class="brand-mark">SS</span>
+        <span>
+          <strong>Student Smart Market</strong>
+          <small>Affordable campus essentials</small>
+        </span>
+      </a>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="products.html" class="active">Products</a>
+        <a href="wishlist.html">Wishlist</a>
+        <a href="cart.html">Cart <span class="nav-count" data-cart-count>0</span></a>
+        <a href="auth.html">Login</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="icon-button" type="button" data-theme-toggle aria-label="Toggle theme">◐</button>
+      </div>
+    </header>
+
+    <main class="page-layout">
+      <aside class="filters-panel">
+        <span class="eyebrow">Smart filters</span>
+        <h1>Discover affordable products</h1>
+        <p>Filter by category or budget and find the best options for your semester needs.</p>
+        <div class="filter-group">
+          <label for="search-input">Search</label>
+          <input id="search-input" type="search" placeholder="Search affordable study items..." data-product-search />
+        </div>
+        <div class="filter-group">
+          <label for="category-filter">Category</label>
+          <select id="category-filter" data-category-filter>
+            <option value="all">All Categories</option>
+          </select>
+        </div>
+        <div class="filter-group">
+          <label for="price-filter">Price Range</label>
+          <select id="price-filter" data-price-filter>
+            <option value="all">Any Price</option>
+            <option value="500">Under ₹500</option>
+            <option value="1000">Under ₹1000</option>
+          </select>
+        </div>
+        <a class="secondary-button" href="wishlist.html">Go to Wishlist</a>
+      </aside>
+
+      <section>
+        <div class="section-heading">
+          <div>
+            <span class="eyebrow">Products</span>
+            <h2>Curated essentials for campus and hostel life</h2>
+          </div>
+          <p class="results-text" data-results-text></p>
+        </div>
+        <div class="product-grid" data-products-grid></div>
+      </section>
+    </main>
+  </div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
